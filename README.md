@@ -55,7 +55,7 @@
 
 ## 2. Результат работы программы
 
-<img width="1115" height="68" alt="image" src="https://github.com/user-attachments/assets/b450f903-c3b0-4450-86c7-a18c9f727d91" />
+<img width="1101" height="148" alt="image" src="https://github.com/user-attachments/assets/821c6ad2-32fe-412a-965f-c10d19af48ad" />
 
 ## 3. Информация о разработчике
 
