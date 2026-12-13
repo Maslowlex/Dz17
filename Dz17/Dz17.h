@@ -1,0 +1,1 @@
+int* before_zero(const int* a, int n, int* size);
