@@ -3,7 +3,7 @@
 
 ## Условие задачи
 
-<img width="739" height="389" alt="image" src="https://github.com/user-attachments/assets/0e093721-ff88-4396-b929-90790a0615a1" />
+<img width="755" height="578" alt="image" src="https://github.com/user-attachments/assets/96ba48db-d7b5-49d5-9242-ecc16629dd53" />
 ---
 
 ## 1. Алгоритм
